@@ -1,0 +1,9 @@
+# CMake build directories
+out/
+build/
+
+# Visual Studio cache & legacy project files
+.vs/
+x64/
+*.sln
+*.vcxproj*
